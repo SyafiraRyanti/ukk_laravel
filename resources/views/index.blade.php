@@ -20,7 +20,7 @@
         <div class="container">
             <div class="row mt-4">
                 <div class="col-lg-12 text-center mt-3">
-                    <h3><u>STATISTIK</u></h3>
+                    <h3 class="text-bold" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif"><u>STATISTIK</u></h3>
                     <div class="row">
                         <div class="col-lg-3">
                             <div class="card text-center mt-5">
@@ -33,24 +33,24 @@
                         <div class="col-lg-3">
                             <div class="card text-center mt-5">
                                 <div class="card-body rounded-2 shadow" style="background-color:rgba(51, 110, 199, 0.836)">
-                                    <h2>100</h2>
+                                    <h2 class="text-white">100</h2>
                                     <p class="text-bold text-white">Guru</p>
                                 </div>
                             </div>
                         </div>
                         <div class="col-lg-3">
                             <div class="card text-center mt-5">
-                                <div class="card-body btn btn-outline-secondary shadow">
-                                    <h2>45</h2>
-                                    <p class="text-bold">Rombel</p>
+                                <div class="card-body rounded-2 shadow" style="background-color:rgba(12, 59, 129, 0.945)">
+                                    <h2 class="text-white">45</h2>
+                                    <p class="text-bold text-white">Rombel</p>
                                 </div>
                             </div>
                         </div>
                         <div class="col-lg-3">
                             <div class="card text-center mt-5">
-                                <div class="card-body btn btn-outline-secondary shadow">
-                                    <h2>5</h2>
-                                    <p class="text-bold">Program Keahlian</p>
+                                <div class="card-body rounded-2 shadow" style="background-color:rgba(51, 110, 199, 0.836)">
+                                    <h2 class="text-white">5</h2>
+                                    <p class="text-bold text-white">Program Keahlian</p>
                                 </div>
                             </div>
                         </div>
@@ -63,7 +63,7 @@
     <!-- SECTION JURUSAN -->
         <div id="jurusan" class="col-lg-12 py-5 scroll-mt-20">
             <div class="card text-center text-white mt-5">
-                <div class="card-body bg-secondary">
+                <div class="card-body" style="background-color:rgba(12, 59, 129, 0.945)">
                     <h3>KONSENTRASI KEAHLIAN</h3>
                 </div>
             </div>
@@ -154,24 +154,24 @@
                     <h2><u>BERITA</u></h2>
                     <div class="row">
                         <div class="col-lg-6 mt-5">
-                            <div class="card">
-                                <div class="card-header">
-                                    <img width="100%" src="https://assets.radartasik.id/main/2025/01/SMKn-4-tasikmalaya.webp" alt="">
+                            <div class="card shadow">
+                                <div class="card-body">
+                                    <img width="100%" class="rounded-3" src="https://assets.radartasik.id/main/2025/01/SMKn-4-tasikmalaya.webp" alt="">
                                 </div>
                                 <div class="card-body text-center">
                                     <h5>SMKN 4 Tasikmalaya Terapkan Aturan Ketat Terhadap Kendaraan Bermotor</h5>
-                                    <a class="btn btn-secondary mt-2" href="/berita1">Baca Selengkapnya</a>
+                                    <a class="btn text-white mt-2" style="background-color:rgba(12, 59, 129, 0.945)" href="/berita1">Baca Selengkapnya</a>
                                 </div>
                             </div>
                             </div>
                             <div class="col-lg-6 mt-5">
-                                <div class="card">
-                                    <div class="card-header">
-                                        <img width="100%" src="./assets/img/berita.jpg" alt="">
+                                <div class="card shadow">
+                                    <div class="card-body">
+                                        <img width="100%" class="rounded-3" src="./assets/img/berita.jpg" alt="">
                                     </div>
                                     <div class="card-body text-center">
                                         <h5>Kampanye Keselamatan Berkendara,Astra Honda Motor Resmikan Sapety Riding SMKN 4 Tasikmalaya</h5>
-                                        <a class="btn btn-secondary mt-2" href="/berita">Baca Selengkapnya</a>
+                                        <a class="btn text-white mt-2" style="background-color:rgba(12, 59, 129, 0.945)" href="/berita">Baca Selengkapnya</a>
                                     </div>
                                 </div>
                             </div>

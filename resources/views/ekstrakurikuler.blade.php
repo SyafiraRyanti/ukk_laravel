@@ -1,9 +1,9 @@
 <x-header/>
 
 <!-- SECTION EKSTRAKURIKULER -->
-        <div id="eskul" class="col-lg-12">
+        <div class="col-lg-12">
             <div class="card text-center text-white">
-                <div class="card-body bg-secondary">
+                <div class="card-body" style="background-color:rgba(12, 59, 129, 0.945)">
                     <h3>EKSTRAKURIKULER</h3>
                 </div>
             </div>

@@ -1,5 +1,5 @@
 <!-- SECTION FOOTER -->
-    <footer class="bg-dark-subtle mt-5">
+    <footer class="mt-5 text-white" style="background-color:rgba(12, 59, 129, 0.945)">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
@@ -12,17 +12,17 @@
                             <h3>Kontak</h3>
                             <i class="bi bi-telephone-fill"></i> (0265) 7528981 <br>
                             <i class="bi bi-envelope-fill"></i> info@smkn4-tsm.sch.id <br>
-                            <i class="bi bi-instagram"></i><a href="https://www.instagram.com/smkn4tsmofficial?igsh=MW94NmtlenB3NHcyNA=="> Instagram</a><br>
-                            <i class="bi bi-youtube"></i><a href="https://youtube.com/@smkn4tasikmalayamediaoffic704?si=CXvBo0l5iSKx5Oj6"> Youtobe</a><br>
-                            <i class="bi bi-tiktok"></i><a href="https://www.tiktok.com/@smkn4tasikmalaya?_t=ZS-8z3YUwg8VGP&_r=1"> Tiktok</a>
+                            <a class="nav-link" href="https://www.instagram.com/smkn4tsmofficial?igsh=MW94NmtlenB3NHcyNA==" target="_blank"><i class="bi bi-instagram"> Instagram</i></a>
+                            <a class="nav-link" href="https://youtube.com/@smkn4tasikmalayamediaoffic704?si=CXvBo0l5iSKx5Oj6" target="_blank"><i class="bi bi-youtube">Youtobe</i></a> 
+                            <a class="nav-link" href="https://www.tiktok.com/@smkn4tasikmalaya?_t=ZS-8z3YUwg8VGP&_r=1" target="_blank"><i class="bi bi-tiktok"> Tiktok</i></a>
                         </div>
-                        <div class="col-lg-2 ">
+                        <div class="col-lg-2">
                             <h3>Tautan</h3>
                             <ul>
-                                <li><a href="https://www.kemendikbud.go.id/ Kemendikbud">kemedikbud</a></li>
-                                <li><a href="https://disdik.jabarprov.go.id/">Disdik jabar</a></li>
-                                <li><a href="https://diskominfo.jabarprov.go.id/">Provinsi Jabar</a></li>
-                                <li><a href="https://rumah.pendidikan.go.id/ruang/gtk">Ruang GTK</a></li>
+                                <a class="nav-link" href="https://www.kemendikbud.go.id/ Kemendikbud" target="_blank">kemedikbud</a></li>
+                                <a class="nav-link" href="https://disdik.jabarprov.go.id/" target="_blank">Disdik jabar</a></li>
+                                <a class="nav-link" href="https://diskominfo.jabarprov.go.id/" target="_blank">Provinsi Jabar</a></li>
+                                <a class="nav-link" href="https://rumah.pendidikan.go.id/ruang/gtk" target="_blank">Ruang GTK</a></li>
                             </ul>
                             
                         </div>

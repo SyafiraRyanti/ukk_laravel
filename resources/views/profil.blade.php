@@ -3,7 +3,7 @@
     <!-- SECTION PROFIL SEJARAH -->
     <div id="Profil" class="col-lg-12">
         <div class="card text-center text-white fw-bold">
-            <div class="card-body bg-secondary">
+            <div class="card-body" style="background-color:rgba(12, 59, 129, 0.945)">
                 <h3>PROFIL SMKN 4 TASIKMALAYA</h3>
             </div>
         </div>
@@ -13,7 +13,7 @@
             </div>
             <div class="col-lg-7 mt-5">
                 <h3 class="text-center fw-bold">Sejarah Sekolah</h3>
-                <h3 class="text-center text-secondary mt-2 fw-bold"><u>SMKN 4 TASIKMALAYA</u></h3>
+                <h3 class="text-center mt-2 fw-bold" style="color: rgba(12, 59, 129, 0.945)"><u>SMKN 4 TASIKMALAYA</u></h3>
                 <p class="text mt-4 fw-semibold px-5" style="margin-left: 30px;">Sejalan dengan Program Pemerintah dibidang pendidikan Menengah Kejuruan pada saat itu yakni pemerataan akses ditambah pula dengan banyaknya keinginan masyarakat yang mengharapkan adanya SMK Negeri di daerah Kecamatan Purbaratu Kota Tasikmalaya, terutama untuk menampung tamatan dari SLTP yang ingin melanjutkan ke SMK maka beberapa tokoh masyarakat, unsur pejabat pemerintah di Kecamatan Purbaratu Kota Tasikmalaya mengusulkan kepada pemerintah Kota Tasikmalaya dan Pemerintah Provinsi Jawa Barat, agar berdirinya SMK Negeri di Kecamatan Purbaratu Kota Tasikmalaya. Setelah melalui perjuangan yang sangat panjang dari berbagai pihak khususnya Disdik Kota Tasikmalaya dan pihak-pihak terkait lainnya sesuai prosedur dan ketentuan yang berlaku pada waktu itu dengan mengucapkan syukur Alhamdulillah akhirnya pada tahun pelajaran 2010/2011 SMK Negeri 4 Tasikmalaya mulai berdiri, pada awalnya membuka Kompetensi Keahlian Teknik Komputer dan Jaringan dengan pendaftar peserta Didik Baru pada waktu itu berjumlah 44 orang. Pada awalnya tempat belajar menumpang di SMP Negeri 17 Kota Tasikmalaya, dan sekolah induknya adalah SMK Negeri 2 Kota Tasikmalaya, Untuk Tenaga pendidik dan Tenaga Kependidikan masih dibantu sepenuhnya oleh kedua sekolah tersebut. Pada tahun 2012 keluarlah surat Izin Pendirian berdasarkan keputusan kepala Badan Pelayanan Perizinan Terpadu Kota Tasikmalaya No. 420/9/SK-BPPT/2012 Tanggal 06 Februari 2012.</p>
             </div>
         </div>
@@ -24,7 +24,7 @@
     <div class="col-lg-12">
             <div class="container">
                 <div class="card text-center text-white fw-bold">
-                    <div class="card-body bg-secondary">
+                    <div class="card-body" style="background-color:rgba(12, 59, 129, 0.945)">
                         <h3>VISI & MISI</h3>
                     </div>
                 </div>
